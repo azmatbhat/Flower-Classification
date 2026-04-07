@@ -1,0 +1,30 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset (IMPORTANT)
+data/
+
+# Model files (optional - if large)
+models/*.h5
+models/*.keras
+
+# System files
+.DS_Store
+
+# VS Code
+.vscode/
+
+#Pictures
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
