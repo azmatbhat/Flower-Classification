@@ -1,4 +1,4 @@
-# 🌸 Flower Classification using Deep Learning
+# Flower Classification using Deep Learning
 
 This project is a deep learning-based image classification system that identifies different types of flowers using transfer learning. It uses a pretrained MobileNetV2 model to achieve high accuracy with efficient training and prediction.
 
@@ -35,7 +35,3 @@ Through this project, concepts like transfer learning, image preprocessing, mode
 Future improvements can include adding more classes, deploying as a web app (Streamlit), improving accuracy with fine-tuning, and adding evaluation metrics like confusion matrix.
 
 Author: Azmat Rafeeq
-
-
-
-
